@@ -27,3 +27,6 @@ Behoud je eigen scene.webp en vier transparante oogleden in assets: ogen_sluiten
 
 ## 8.8
 De aangeleverde scene en vier WebP-oogleden zijn inbegrepen. Oogleden zijn 193 × 120 pixels, geplaatst op (242, 363) in de scene van 1672 × 929 pixels. De originele oogwitten blijven zichtbaar onder de getekende pupillen.
+
+## 8.9
+Ooginstellingen: vier onafhankelijke sliders van -20 tot +20 pixels in de originele scene. Links is links op het scherm. Positief is rechts/omlaag. Linkerpupil standaard +4 px horizontaal; overige correcties 0. Live uitsnede toont de pupilstand zonder knipperen. Instellingen worden lokaal onthouden; standaardknop herstelt de waarden.
