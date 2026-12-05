@@ -30,3 +30,6 @@ De aangeleverde scene en vier WebP-oogleden zijn inbegrepen. Oogleden zijn 193 Ã
 
 ## 8.9
 Ooginstellingen: vier onafhankelijke sliders van -20 tot +20 pixels in de originele scene. Links is links op het scherm. Positief is rechts/omlaag. Linkerpupil standaard +4 px horizontaal; overige correcties 0. Live uitsnede toont de pupilstand zonder knipperen. Instellingen worden lokaal onthouden; standaardknop herstelt de waarden.
+
+## 8.10
+Linkerpupil standaard +5 px; eerdere standaard +4 wordt eenmalig bijgewerkt. Alleen het eerste vak van volgende regels krijgt een fade van 280 ms bij de volgende/actieve markering. Overige vakken wisselen direct.
