@@ -19,3 +19,9 @@
 #levelMenu button:hover,#levelMenu button:focus-visible{background:#dcb77c;outline:2px solid #94602e;outline-offset:-2px}
 
 #countdown{position:absolute;z-index:2;top:2%;left:0;right:0;height:24%;display:grid;place-items:center;color:#fff4df;font:700 7cqw system-ui;text-shadow:0 .25cqw .5cqw #49311d;pointer-events:none}#countdown[hidden]{display:none}.bottom #reset svg{position:absolute;left:50%;top:50%;width:48%;height:48%;transform:translate(-50%,-50%);background:#c91b12;border-radius:22%;padding:5%;pointer-events:none}
+
+/* 8.7: independent artwork, gaze and eyelid layers */
+.scene{z-index:0}.gaze,#eyelids{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.gaze{z-index:1}#eyelids{z-index:2}#eyelids img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}#eyelids img[hidden]{display:none}
+
+/* Native 1672 x 929 scene, cropped eyelids at x242 y363. */
+.stage{aspect-ratio:1672/929}#eyelids img{inset:auto;left:14.47368421%;top:39.07427341%;width:11.5430622%;height:12.91711518%}

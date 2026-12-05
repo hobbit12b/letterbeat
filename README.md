@@ -16,6 +16,14 @@ Versie 8.2: klik op het houten levelbordje en kies direct een level met het bijb
 
 Versie 8.3: Dikgedrukt is standaard, ook bij de eerste opening na een update. Een daarna gekozen letterdikte wordt onthouden.
 
-Versie 8.4: alle geselecteerde letters of maximaal vijf; extra oefenletter minimaal eenmaal per regel. Aftellen 4–1 op het ingestelde tempo; eigen muziek begint na het aftellen (niet automatisch gesynchroniseerd). Herstartknop zichtbaar linksonder.
+Versie 8.4: alle geselecteerde letters of maximaal vijf; extra oefenletter minimaal eenmaal per regel. Aftellen 4–1 op het ingestelde tempo; muziek begint bij het aftellen (eigen muziek niet automatisch gesynchroniseerd). Herstartknop zichtbaar linksonder.
 
 Versie 8.5: standaard vijf willekeurige letters per ronde (of alle bij minder dan vijf). Opnieuw spelen trekt een nieuwe willekeurige selectie; overlap is mogelijk. De extra oefenletter telt mee en verschijnt in iedere regel. Optioneel blijft de volledige selectie beschikbaar als letterpool; niet iedere letter hoeft in een korte ronde te verschijnen.
+
+Versie 8.6: muziek start bij tel 4 en loopt door tijdens het spel; ook eigen muziek start vóór de eerste letter.
+
+## Ooganimatie 8.7
+Behoud je eigen scene.webp en vier transparante oogleden in assets: ogen_sluiten1.png t/m ogen_sluiten4.png (ook ogen_dicht en webp worden ondersteund). De overlays moeten dezelfde canvasverhouding en positie hebben als scene.webp. Zonder alle vier bestanden blijft alleen de blik actief. De pupillen zijn afgestemd op de meegeleverde scene.
+
+## 8.8
+De aangeleverde scene en vier WebP-oogleden zijn inbegrepen. Oogleden zijn 193 × 120 pixels, geplaatst op (242, 363) in de scene van 1672 × 929 pixels. De originele oogwitten blijven zichtbaar onder de getekende pupillen.
