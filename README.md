@@ -1,13 +1,3 @@
 # LetterBeat Kerst
-
-Open index.html in Chrome of Edge. Klik Start om geluid toe te staan.
-
-## GitHub Pages
-Upload de inhoud van deze map naar de hoofdmap van je repository. Ga naar Settings > Pages > Deploy from a branch > main > / (root) > Save. Open de URL die GitHub toont.
-
-## Muziek
-Jingle Bells wordt lokaal gegenereerd. Eigen muziek: kies een rechtmatig verkregen audiobestand via het leerkrachtenmenu en stel BPM handmatig in. De beat wordt niet automatisch gedetecteerd; de opname moet op de eerste tel beginnen. Bij een afwijkend tempo kan de muziek uit de pas lopen. Het bestand wordt niet geüpload.
-
-Spatie: start/pauze. F11: volledig scherm als de knop niet werkt.
-
-De spelcode is syntactisch gecontroleerd; praktijktest op digibord nog nodig.
+Open index.html in Chrome of Edge. Geen installatie nodig. Voor GitHub Pages: upload de inhoud van deze map naar de hoofdmap van een repository, kies Settings > Pages > Deploy from a branch > main / (root).
+Kies letters, tempo en level. Start na vier tellen. Spatie pauzeert. Het tandwiel opent de instellingen. De klanken worden niet automatisch beoordeeld. Jingle Bells is een gesynthetiseerde publieke-domeinmelodie. Eigen muziek kan lokaal worden gekozen; stel zelf het BPM in. De pupillen volgen de actuele positie van de letter; het hoofd is onderdeel van de vaste illustratie.
