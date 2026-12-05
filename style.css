@@ -26,7 +26,10 @@
 /* Native 1672 x 929 scene, cropped eyelids at x242 y363. */
 .stage{aspect-ratio:1672/929}#eyelids img{inset:auto;left:14.47368421%;top:39.07427341%;width:11.5430622%;height:12.91711518%}
 
-.eyeSettings{border-top:1px solid #8e7560;margin:18px 0;padding-top:12px}.eyeSettings h3{margin:0 0 8px}.eyeSettings p{font-size:14px}.eyePreview{width:min(290px,100%);overflow:hidden;border-radius:10px}.eyePreview svg{display:block;width:100%;height:auto}.eyeSliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:16px 0}.eyeSliders input{width:100%;max-width:none;accent-color:#e6b66f}.eyeSliders output{font-variant-numeric:tabular-nums;color:#ffd69c}
 
 /* 8.10: fade only the first tile of each subsequent row. */
 .tile{transition:none}.tile.row-start.next,.tile.row-start.active{transition:background-color .28s ease,opacity .28s ease,box-shadow .28s ease,outline-color .28s ease,transform .28s ease}
+
+/* 8.12: straight lowercase l, independent of the font glyph. */
+.straight-l{display:inline-block;width:.30em;height:.78em;vertical-align:-.02em;overflow:visible;stroke-width:calc(10 + (var(--letter-weight,700) - 400) / 75)}
+#focus.straight-l-selected{font-family:Arial,sans-serif}

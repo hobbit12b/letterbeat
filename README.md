@@ -29,7 +29,13 @@ Behoud je eigen scene.webp en vier transparante oogleden in assets: ogen_sluiten
 De aangeleverde scene en vier WebP-oogleden zijn inbegrepen. Oogleden zijn 193 × 120 pixels, geplaatst op (242, 363) in de scene van 1672 × 929 pixels. De originele oogwitten blijven zichtbaar onder de getekende pupillen.
 
 ## 8.9
-Ooginstellingen: vier onafhankelijke sliders van -20 tot +20 pixels in de originele scene. Links is links op het scherm. Positief is rechts/omlaag. Linkerpupil standaard +4 px horizontaal; overige correcties 0. Live uitsnede toont de pupilstand zonder knipperen. Instellingen worden lokaal onthouden; standaardknop herstelt de waarden.
+Oogstand is vast ingesteld: links +9 px horizontaal, 0 px verticaal; rechts +6 px horizontaal, +2 px verticaal. Geen sliders of opgeslagen oogcorrecties meer.
 
 ## 8.10
-Linkerpupil standaard +5 px; eerdere standaard +4 wordt eenmalig bijgewerkt. Alleen het eerste vak van volgende regels krijgt een fade van 280 ms bij de volgende/actieve markering. Overige vakken wisselen direct.
+Alleen het eerste vak van volgende regels krijgt een fade van 280 ms bij de volgende/actieve markering. Overige vakken wisselen direct.
+
+## 8.11
+Vaste oogcorrecties [9, 0, 6, 2]; ooginstellingen verwijderd. Automatische blik en knipperen blijven actief.
+
+## 8.12
+De kleine l wordt op het speelbord en in de letterknoppen als rechte verticale lijn getekend, zonder haakje. De dikte volgt de letterdikte-instelling. De extra-oefenletterkeuze gebruikt voor l Arial (native select). Alle andere speelletters blijven SchoolKX.
