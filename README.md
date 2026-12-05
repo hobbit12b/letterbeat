@@ -15,3 +15,7 @@ Kies Normaal of Dikgedrukt bij Letterdikte in de leerkrachtinstellingen. Dikgedr
 Versie 8.2: klik op het houten levelbordje en kies direct een level met het bijbehorende standaardtempo. Het menu sluit automatisch. Handmatig tempo aanpassen kan via de leerkrachtinstellingen.
 
 Versie 8.3: Dikgedrukt is standaard, ook bij de eerste opening na een update. Een daarna gekozen letterdikte wordt onthouden.
+
+Versie 8.4: alle geselecteerde letters of maximaal vijf; extra oefenletter minimaal eenmaal per regel. Aftellen 4–1 op het ingestelde tempo; eigen muziek begint na het aftellen (niet automatisch gesynchroniseerd). Herstartknop zichtbaar linksonder.
+
+Versie 8.5: standaard vijf willekeurige letters per ronde (of alle bij minder dan vijf). Opnieuw spelen trekt een nieuwe willekeurige selectie; overlap is mogelijk. De extra oefenletter telt mee en verschijnt in iedere regel. Optioneel blijft de volledige selectie beschikbaar als letterpool; niet iedere letter hoeft in een korte ronde te verschijnen.

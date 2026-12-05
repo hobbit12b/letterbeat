@@ -17,3 +17,5 @@
 #levelMenu button{display:flex;align-items:center;justify-content:space-between;gap:.3cqw;width:100%;padding:.65cqw .45cqw;border:0;border-radius:.35cqw;background:transparent;color:#51351f;font:600 1.05cqw system-ui,sans-serif;white-space:nowrap;cursor:pointer;box-shadow:none}
 #levelMenu button.selected{background:#e6c38c;box-shadow:inset .2cqw 0 #94602e}
 #levelMenu button:hover,#levelMenu button:focus-visible{background:#dcb77c;outline:2px solid #94602e;outline-offset:-2px}
+
+#countdown{position:absolute;z-index:2;top:2%;left:0;right:0;height:24%;display:grid;place-items:center;color:#fff4df;font:700 7cqw system-ui;text-shadow:0 .25cqw .5cqw #49311d;pointer-events:none}#countdown[hidden]{display:none}.bottom #reset svg{position:absolute;left:50%;top:50%;width:48%;height:48%;transform:translate(-50%,-50%);background:#c91b12;border-radius:22%;padding:5%;pointer-events:none}
