@@ -13,3 +13,5 @@ Download SchoolKX_2020-Regular.otf uit https://github.com/kostex/SchoolKX_New/tr
 Kies Normaal of Dikgedrukt bij Letterdikte in de leerkrachtinstellingen. Dikgedrukt is synthetische vetdruk. De keuze wordt lokaal onthouden indien de browser opslag toestaat.
 
 Versie 8.2: klik op het houten levelbordje en kies direct een level met het bijbehorende standaardtempo. Het menu sluit automatisch. Handmatig tempo aanpassen kan via de leerkrachtinstellingen.
+
+Versie 8.3: Dikgedrukt is standaard, ook bij de eerste opening na een update. Een daarna gekozen letterdikte wordt onthouden.

@@ -16,8 +16,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!levelMenu.hidden){
 
 // Letterdikte: wijzig direct, zonder de oefening opnieuw te starten.
 const weightSelect=$('letterWeight');
-let savedWeight='400';
-try{if(localStorage.getItem('letterbeat.letterWeight')==='700')savedWeight='700'}catch(e){}
+let savedWeight='700';
+try{if(localStorage.getItem('letterbeat.letterWeight.v83')==='400')savedWeight='400'}catch(e){}
 weightSelect.value=savedWeight;
-function applyLetterWeight(){const w=weightSelect.value==='700'?'700':'400';document.documentElement.style.setProperty('--letter-weight',w);try{localStorage.setItem('letterbeat.letterWeight',w)}catch(e){}}
+function applyLetterWeight(){const w=weightSelect.value==='700'?'700':'400';document.documentElement.style.setProperty('--letter-weight',w);try{localStorage.setItem('letterbeat.letterWeight.v83',w)}catch(e){}}
 weightSelect.addEventListener('change',applyLetterWeight);applyLetterWeight();
