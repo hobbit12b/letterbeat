@@ -39,3 +39,6 @@ Vaste oogcorrecties [9, 0, 6, 2]; ooginstellingen verwijderd. Automatische blik 
 
 ## 8.12
 De kleine l wordt op het speelbord en in de letterknoppen als rechte verticale lijn getekend, zonder haakje. De dikte volgt de letterdikte-instelling. De extra-oefenletterkeuze gebruikt voor l Arial (native select). Alle andere speelletters blijven SchoolKX.
+
+## 8.13
+Muziektiming: geen inhaalbeats na vertraging; dubbele start geblokkeerd, reset annuleert lopende start. Geen autoplay.
